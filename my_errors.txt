@@ -1,0 +1,18 @@
+Warning: Teleporting vehicle '5.0'; waited too long (blocked), lane='112142498#0_0', time=22268.00.
+Warning: Vehicle '5.0' skips stop on lane '112142498#0_0' time=22268.00.
+Warning: Vehicle '5.0' ends teleporting on edge '112142498#1', time=22268.00.
+Warning: Teleporting vehicle '4.0'; waited too long (blocked), lane='612810674#1_0', time=22429.00.
+Warning: Vehicle '4.0' skips stop on lane '612810674#1_0' time=22429.00.
+Warning: Vehicle '4.0' ends teleporting on edge '612810673#0', time=22429.00.
+Warning: Teleporting vehicle '1.0'; waited too long (blocked), lane='112142498#0_0', time=22742.00.
+Warning: Vehicle '1.0' skips stop on lane '112142498#0_0' time=22742.00.
+Warning: Vehicle '1.0' ends teleporting on edge '112142498#1', time=22742.00.
+Warning: Teleporting vehicle '1.0'; waited too long (blocked), lane='112142498#1_0', time=23071.00.
+Warning: Vehicle '1.0' skips stop on lane '112142498#1_0' time=23071.00.
+Warning: Vehicle '1.0' ends teleporting on edge '112142498#2', time=23071.00.
+Warning: Teleporting vehicle '2.0'; waited too long (blocked), lane='95850715#2_0', time=23458.00.
+Warning: Vehicle '2.0' skips stop on lane '95850715#2_0' time=23458.00.
+Warning: Vehicle '2.0' ends teleporting on edge '95850715#3', time=23458.00.
+Warning: Teleporting vehicle '3.0'; waited too long (blocked), lane='678134217#2_0', time=23770.00.
+Warning: Vehicle '3.0' skips stop on lane '678134217#2_0' time=23770.00.
+Warning: Vehicle '3.0' ends teleporting on edge '1175871547', time=23770.00.

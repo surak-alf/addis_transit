@@ -1,0 +1,25 @@
+<configuration>
+    <input>
+        <net-file value="sumo_files/addis.net.xml"/>
+        <route-files value="sumo_files/routes.rou.xml"/>
+        <additional-files value="sumo_files/stops.add.xml,sumo_files/pt_vehicles.add.xml,sumo_files/edge_data.add.xml"/>
+    </input>
+
+    <time>
+        <begin value="0"/>
+        <end value="86400"/>
+    </time>
+
+    <report>
+        <verbose value="true"/>
+        <no-step-log value="false"/>
+        <duration-log.statistics value="true"/>
+    </report>
+
+    <output>
+        <summary value="outputs/summary.xml"/>
+        <tripinfo-output value="outputs/tripinfo.xml"/>
+        <vehroute-output value="outputs/vehroute.xml"/>
+    </output>
+</configuration>
+

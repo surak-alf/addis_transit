@@ -1,0 +1,36 @@
+# --- SUMO Outputs (Ignore simulation results) ---
+*.xml.gz
+tripinfo.xml
+vehroute.xml
+stopinfo.xml
+summary.xml
+fcd.xml
+*.log
+
+# --- Large/Auto-generated Net & Route files ---
+# Only ignore these if you want to keep your repo light. 
+# Keep your manual config files!
+*.net.xml.bak
+*.rou.xml.bak
+*.add.xml.bak
+
+# --- GTFS / Data ---
+# Ignore raw zip files if they are large
+data/*.zip
+*.cache
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.env
+data/
+
+# --- OS / IDE ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

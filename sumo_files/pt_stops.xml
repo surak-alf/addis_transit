@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-02-10T15:49:39.229866+03:00 by Eclipse SUMO netconvert 1.25.0
+<netconvertConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/netconvertConfiguration.xsd">
+
+    <input>
+        <osm-files value="osm/addis_map.osm.xml"/>
+    </input>
+
+    <output>
+        <output-file value="sumo_files/addis.net.xml"/>
+        <ptstop-output value="sumo_files/pt_stops.xml"/>
+        <ptline-output value="sumo_files/pt_lines.xml"/>
+    </output>
+
+    <projection>
+        <proj.utm value="true"/>
+    </projection>
+
+    <formats>
+        <osm.stop-output.length value="20"/>
+        <osm.all-attributes value="true"/>
+    </formats>
+
+</netconvertConfiguration>
+-->
+
+<additional xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/additional_file.xsd">
+    <busStop id="10781643830" name="Shola Abyssinia Bank" lane="760620928#1_0" startPos="15.84" endPos="30.84" friendlyPos="true" lines="AB079"/>
+    <busStop id="10823916391" name="Yeka 03" lane="61605508_0" startPos="1926.84" endPos="1941.84" friendlyPos="true" lines="D23 SH066"/>
+    <busStop id="10886427072" name="Yetebaberut" lane="678134210_0" startPos="1477.68" endPos="1492.68" friendlyPos="true" lines="Minibus LK 001 Minibus LK 009"/>
+    <busStop id="10886991026" name="Megenagna" lane="761078796_0" startPos="404.32" endPos="419.32" friendlyPos="true" lines="Minibus LK 009"/>
+    <busStop id="10886991027" name="Meshualekia" lane="95850715#3_0" startPos="17.38" endPos="32.38" friendlyPos="true" lines="Minibus LK 009"/>
+    <busStop id="10886991032" name="Safari" lane="1172425434_0" startPos="142.28" endPos="157.28" friendlyPos="true" lines="Minibus LK 001"/>
+    <busStop id="10925966505" name="Meshageria" lane="678134210_0" startPos="786.34" endPos="801.34" friendlyPos="true" lines="Minibus LK 009"/>
+    <busStop id="10925966506" name="Derartu Adebabay" lane="1176155644_0" startPos="0.00" endPos="7.20" friendlyPos="true" lines="Minibus LK 008">
+        <access lane="1171577067_0" pos="19.85" length="52.44" friendlyPos="1"/>
+        <access lane="1171577068_0" pos="28.82" length="6.04" friendlyPos="1"/>
+        <access lane="1175871547_0" pos="117.64" length="43.89" friendlyPos="1"/>
+        <access lane="612810674#0_0" pos="0.00" length="52.92" friendlyPos="1"/>
+        <access lane="749949694_0" pos="0.00" length="194.92" friendlyPos="1"/>
+    </busStop>
+    <busStop id="10925966507" name="Derartu Adebabay" lane="1171577067_0" startPos="1.73" endPos="16.73" friendlyPos="true" lines="Minibus LK 009"/>
+    <busStop id="10925966508" name="Gebreal" lane="61605508_0" startPos="1685.67" endPos="1700.67" friendlyPos="true" lines="Minibus LK 008"/>
+    <busStop id="10925966510" name="Aba Kiros" lane="61605508_0" startPos="0.00" endPos="15.00" friendlyPos="true" lines="Minibus LK 001 Minibus LK 003 Minibus LK 008 Minibus LK 009">
+        <access lane="1175976364_0" pos="7.73" length="162.64" friendlyPos="1"/>
+        <access lane="1238531081_0" pos="68.16" length="163.26" friendlyPos="1"/>
+        <access lane="755468021_0" pos="323.15" length="221.40" friendlyPos="1"/>
+    </busStop>
+    <busStop id="10926074605" name="Ayat" lane="749949694_0" startPos="37.89" endPos="52.89" friendlyPos="true" lines="Minibus LK 003"/>
+    <busStop id="10926896756" name="Se&apos;alite Mihret" lane="165070357#0_0" startPos="34.87" endPos="49.87" friendlyPos="true" lines="Minibus LK 009"/>
+    <busStop id="11034647605" name="Megenagna" lane="1188339685#0_0" startPos="0.00" endPos="15.00" friendlyPos="true" lines="AB022 AB011"/>
+    <busStop id="11057053412" name="Aba Kiros Roundabout" lane="61605508_0" startPos="0.00" endPos="15.00" friendlyPos="true" lines="D23 SH066">
+        <access lane="1175976364_0" pos="7.10" length="162.39" friendlyPos="1"/>
+        <access lane="1238531081_0" pos="68.16" length="162.94" friendlyPos="1"/>
+        <access lane="755468021_0" pos="323.15" length="220.70" friendlyPos="1"/>
+    </busStop>
+    <busStop id="11167384416" name="Gurd-shola" lane="1096200708_0" startPos="234.09" endPos="249.09" friendlyPos="true" lines="AB022"/>
+    <busStop id="11698439609" name="መገናኛ ታክሲ (ባስ) ማቆሚያ" lane="531632677_0" startPos="162.87" endPos="177.87" friendlyPos="true"/>
+    <busStop id="3752876608" name="C.M.C" lane="1098266608_1" startPos="26.54" endPos="226.54" friendlyPos="true"/>
+    <busStop id="4618298090" name="ታክሲ መጫኛ" lane="1227381269_0" startPos="45.93" endPos="60.93" friendlyPos="true">
+        <access lane="-25012624_0" pos="574.13" length="198.59" friendlyPos="1"/>
+        <access lane="45892557_0" pos="0.00" length="130.48" friendlyPos="1"/>
+        <access lane="583902180_0" pos="13.07" length="202.83" friendlyPos="1"/>
+        <access lane="583902181_0" pos="10.15" length="180.85" friendlyPos="1"/>
+        <access lane="762340609_0" pos="52.67" length="81.86" friendlyPos="1"/>
+    </busStop>
+    <busStop id="5555765096" name="Hanna Mariam" lane="1239423866#0_0" startPos="0.00" endPos="15.00" friendlyPos="true"/>
+    <busStop id="5936571885" name="49 ማዞሪያ" lane="755224012_0" startPos="0.00" endPos="0.53" friendlyPos="true"/>
+    <busStop id="6445263486" name="መስቀለኛ" lane="549286379#1_0" startPos="211.67" endPos="226.67" friendlyPos="true"/>
+    <busStop id="6533832685" name="ሚሽን ማዞሪያ" lane="754643297#2_0" startPos="151.66" endPos="166.66" friendlyPos="true">
+        <access lane="-199007850_0" pos="129.79" length="260.60" friendlyPos="1"/>
+        <access lane="199007796#0_0" pos="0.00" length="260.12" friendlyPos="1"/>
+        <access lane="199007850_0" pos="0.00" length="255.81" friendlyPos="1"/>
+        <access lane="578336199#0_0" pos="573.82" length="248.57" friendlyPos="1"/>
+        <access lane="578336199#1_0" pos="0.00" length="252.57" friendlyPos="1"/>
+    </busStop>
+    <busStop id="7009876556" name="Se&apos;alite Mihret Church" lane="200567867#0_0" startPos="400.11" endPos="415.11" friendlyPos="true" lines="D23 AB079 SH066"/>
+    <busStop id="7022361366" name="Megenagna Terminal" lane="749949678_0" startPos="23.31" endPos="38.31" friendlyPos="true" lines="D23 SH066"/>
+    <busStop id="7022361366@15485956" name="Megenagna Terminal" lane="749949676_0" startPos="0.00" endPos="14.59" friendlyPos="true" lines="AB079"/>
+    <busStop id="7034619075" name="Megenagna / Zefmesh" lane="36003879_0" startPos="98.32" endPos="113.32" friendlyPos="true"/>
+    <busStop id="7037142417" name="Marathon Motor (Megenagna)" lane="1188339685#1_0" startPos="4.79" endPos="19.79" friendlyPos="true" lines="AB079"/>
+    <busStop id="7037142469" name="Megenagna" lane="755224010_0" startPos="0.00" endPos="7.22" friendlyPos="true" lines="AB079"/>
+    <busStop id="7037142471" name="Abysinia Cafe Area" lane="558111305#0_0" startPos="5.12" endPos="20.12" friendlyPos="true" lines="AB011"/>
+    <busStop id="7037183493" name="Management Institute" lane="200567867#0_0" startPos="367.43" endPos="382.43" friendlyPos="true" lines="AB022"/>
+    <busStop id="7037183497" name="St. Micheal Church" lane="95850715#2_0" startPos="31.60" endPos="46.60" friendlyPos="true" lines="D23 AB079 SH066"/>
+    <busStop id="7037183513" name="Yetebaberut" lane="531910935#1_0" startPos="420.05" endPos="435.05" friendlyPos="true" lines="AB022 AB011"/>
+    <busStop id="7037183516" name="Meri" lane="678134210_0" startPos="734.85" endPos="749.85" friendlyPos="true" lines="D23 SH066"/>
+    <busStop id="7037183525" name="Safari" lane="531910935#0_0" startPos="58.65" endPos="73.65" friendlyPos="true" lines="AB079 AB022 AB011"/>
+    <busStop id="7049921447" name="Hill Bottom (Recreation)" lane="531914720_0" startPos="361.68" endPos="376.68" friendlyPos="true" lines="D23 SH066">
+        <access lane="1171577067_0" pos="0.00" length="149.38" friendlyPos="1"/>
+        <access lane="1171577068_0" pos="32.03" length="188.90" friendlyPos="1"/>
+        <access lane="1175871546_0" pos="74.35" length="104.30" friendlyPos="1"/>
+        <access lane="612810674#0_0" pos="0.00" length="184.12" friendlyPos="1"/>
+        <access lane="749949694_0" pos="8.94" length="167.29" friendlyPos="1"/>
+    </busStop>
+    <busStop id="7049921448" name="Zone 8" lane="61605508_0" startPos="2786.47" endPos="2801.47" friendlyPos="true" lines="D23 SH066"/>
+    <busStop id="7098833728" name="Gurd-shola" lane="558107787_0" startPos="126.15" endPos="141.15" friendlyPos="true" lines="D23 AB079 SH066"/>
+    <busStop id="7098833729" name="Civil Service College" lane="1136170022_0" startPos="616.13" endPos="631.13" friendlyPos="true" lines="D23 AB079 AB022 AB011 SH066"/>
+    <busStop id="7098833730" name="St. Michael" lane="95850715#3_0" startPos="178.51" endPos="193.51" friendlyPos="true" lines="AB079 AB022 AB011"/>
+    <busStop id="7098833731" name="Sunshine Apartments" lane="531910935#1_0" startPos="319.78" endPos="334.78" friendlyPos="true" lines="AB079"/>
+    <busStop id="7105158906" name="CMC (Apartments)" lane="95850715#0_0" startPos="104.87" endPos="119.87" friendlyPos="true" lines="D23 AB079 AB022 SH066"/>
+    <busStop id="7105158907" name="Tafo Condominium 2" lane="61605508_0" startPos="1034.22" endPos="1049.22" friendlyPos="true" lines="D23 SH066"/>
+    <busStop id="7105158908" name="Tafo Condominium 1" lane="61605508_0" startPos="591.41" endPos="606.41" friendlyPos="true" lines="D23 SH066"/>
+    <busStop id="7110438110" name="Lamberet (Queens)" lane="1205481780_0" startPos="268.80" endPos="283.80" friendlyPos="true" lines="AB011"/>
+</additional>

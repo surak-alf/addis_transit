@@ -1,0 +1,6 @@
+<additional>
+    <edgeData id="edgeStats"
+              file="../outputs/edge_delay.xml"
+              period="300"
+              trackVehicles="true"/>
+</additional>
